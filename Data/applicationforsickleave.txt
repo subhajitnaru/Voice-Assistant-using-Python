@@ -1,0 +1,32 @@
+Here is a sample application for sick leave in a letter format:
+
+[Your Name]
+[Your Address]
+[City, State, Pincode]
+[Email ID]
+[Date]
+
+[Recipient's Name]
+[Recipient's Designation]
+[Company/Organization Name]
+[Company/Organization Address]
+[City, State, Pincode]
+
+Dear [Recipient's Name],
+
+I am writing to request a sick leave from [Date of Leave] to [Date of Leave] as I am currently unwell and unable to attend work.
+
+Unfortunately, I am suffering from [briefly mention your illness or health issue, e.g. fever, flu, back pain, etc.]. Due to this, I am not in a condition to perform my duties and require some time to recover.
+
+I apologize for any inconvenience this may cause and will ensure that all my tasks are completed as soon as possible. I will keep you updated on my health and will provide a medical certificate if required.
+
+I would be grateful if you could approve my request for sick leave. If there is any urgent work that needs my attention in the meantime, please let me know and I will do my best to complete it remotely.
+
+Thank you for your understanding and support.
+
+Sincerely,
+
+[Your Signature]
+[Your Name]
+
+Please note that you should customize this letter as per your needs and the company's policies. Also, make sure to keep a polite and professional tone throughout the letter.
